@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كيان | Kayan Cosmetic — مستحضرات تجميل، عناية بالبشرة وإكسسوارات</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Cairo & Inter for crisp Arabic + English typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Decorative Cursive Font matching Kayan Logo Script -->
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'Inter', 'sans-serif'],
+            latin: ['Inter', 'sans-serif'],
+            script: ['Pacifico', 'cursive'],
+          },
+          boxShadow: {
+            gloss: '0 10px 30px -5px rgba(236, 0, 110, 0.25), 0 4px 12px -2px rgba(0, 0, 0, 0.08)',
+            card: '0 8px 28px -4px rgba(136, 14, 79, 0.12), 0 2px 8px -1px rgba(0, 0, 0, 0.04)',
+            float: '0 16px 40px -8px rgba(236, 0, 110, 0.35)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    .beauty-bg {
+      background-color: #fff6fa;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(255, 182, 217, 0.45) 0%, transparent 45%),
+        radial-gradient(circle at 88% 18%, rgba(236, 0, 110, 0.14) 0%, transparent 42%),
+        radial-gradient(circle at 50% 85%, rgba(255, 209, 232, 0.55) 0%, transparent 55%);
+    }
+
+    .gloss-btn {
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
+    }
+    .gloss-btn:hover {
+      transform: translateY(-2px);
+    }
+    .gloss-btn:active {
+      transform: scale(0.985);
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(236, 0, 110, 0.30); }
+      50% { box-shadow: 0 0 0 12px rgba(236, 0, 110, 0); }
+    }
+    .pulse-ring {
+      animation: pulseGlow 3s infinite;
+    }
+
+    @keyframes slowFloat {
+      0%, 100% { transform: translate(-50%, -50%) scale(1); }
+      50% { transform: translate(-50%, -51.5%) scale(1.02); }
+    }
+    .watermark-float {
+      animation: slowFloat 9s ease-in-out infinite;
+    }
+  </style>
+</head>
+
+<body class="beauty-bg min-h-screen antialiased selection:bg-pink-600 selection:text-white relative overflow-x-hidden">
+
+  <!-- Soft Translucent Feminine Beauty Backdrop & Large Kayan Watermark -->
+  <div aria-hidden="true" class="fixed inset-0 -z-10 pointer-events-none overflow-hidden">
+    <!-- Subtle full-screen glowing cosmetics, body splash & skincare backdrop -->
+    <img
+      src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&w=1600&q=80"
+      alt=""
+      class="w-full h-full object-cover opacity-[0.12] mix-blend-multiply scale-105"
+    />
+    <!-- Soft pastel rose & shimmer gradient veil -->
+    <div class="absolute inset-0 bg-gradient-to-b from-[#fff5f9]/85 via-[#fdf0f6]/75 to-[#fff7fb]/90"></div>
+
+    <!-- LARGE CENTERED KAYAN LOGO WATERMARK -->
+    <div class="fixed top-1/2 left-1/2 watermark-float w-[360px] h-[360px] sm:w-[540px] sm:h-[540px] md:w-[680px] md:h-[680px] opacity-[0.11] select-none flex items-center justify-center">
+      <div id="watermark-logo-mount" class="w-full h-full flex items-center justify-center">
+        <img
+          src="https://i.ibb.co/gbDKp3LL/Whats-App-Image-2026-12-13-at-1-57-21-PM.jpg"
+          alt="Kayan Cosmetic Watermark"
+          class="w-full h-full object-contain rounded-full"
+        />
+      </div>
+    </div>
+
+    <!-- Left Side Decorative Floating Beauty Cards (Creams, Body Splash & Skincare) -->
+    <div class="hidden md:flex flex-col gap-5 fixed top-12 left-4 lg:left-8 xl:left-14 w-44 lg:w-52 opacity-95">
+      <div class="relative rounded-[28px] overflow-hidden border-2 border-white shadow-gloss -rotate-6 bg-pink-100 aspect-[3/4]">
+        <img
+          src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80"
+          alt="بدي سبلاش وعطور"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#880E4F]/55 via-transparent to-transparent flex items-end p-3">
+          <span class="text-[11px] font-extrabold text-white drop-shadow">Body Splash</span>
+        </div>
+      </div>
+
+      <div class="relative rounded-[28px] overflow-hidden border-2 border-white shadow-gloss rotate-3 translate-x-4 bg-pink-100 aspect-square">
+        <img
+          src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80"
+          alt="كريمات عناية بالبشرة"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#EC006E]/45 via-transparent to-transparent flex items-end p-3">
+          <span class="text-[11px] font-extrabold text-white drop-shadow">Silky Creams</span>
+        </div>
+      </div>
+
+      <div class="relative rounded-[28px] overflow-hidden border-2 border-white shadow-gloss -rotate-3 bg-pink-100 aspect-[4/3]">
+        <img
+          src="https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=600&q=80"
+          alt="روتين العناية بالبشرة"
+          class="w-full h-full object-cover object-top"
+        />
+      </div>
+    </div>
+
+    <!-- Right Side Decorative Floating Beauty Cards (Makeup, Lotions & Fragrance) -->
+    <div class="hidden md:flex flex-col gap-5 fixed top-16 right-4 lg:right-8 xl:right-14 w-44 lg:w-52 opacity-95">
+      <div class="relative rounded-[28px] overflow-hidden border-2 border-white shadow-gloss rotate-6 bg-pink-100 aspect-[3/4]">
+        <img
+          src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=600&q=80"
+          alt="عطور وبدي سبلاش"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#880E4F]/55 via-transparent to-transparent flex items-end p-3">
+          <span class="text-[11px] font-extrabold text-white drop-shadow">Fragrance Mist</span>
+        </div>
+      </div>
+
+      <div class="relative rounded-[28px] overflow-hidden border-2 border-white shadow-gloss -rotate-3 -translate-x-4 bg-pink-100 aspect-square">
+        <img
+          src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80"
+          alt="مستحضرات تجميل وميكب"
+          class="w-full h-full object-cover"
+        />
+        <div class="absolute inset-0 bg-gradient-to-t from-[#EC006E]/45 via-transparent to-transparent flex items-end p-3">
+          <span class="text-[11px] font-extrabold text-white drop-shadow">Lip &amp; Glow</span>
+        </div>
+      </div>
+
+      <div class="relative rounded-[28px] overflow-hidden border-2 border-white shadow-gloss rotate-3 bg-pink-100 aspect-[4/3]">
+        <img
+          src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80"
+          alt="كريمات وسيروم ترطيب"
+          class="w-full h-full object-cover"
+        />
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Banner -->
+  <div
+    id="toast-banner"
+    role="status"
+    aria-live="polite"
+    class="fixed top-4 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 -translate-y-4 transition-all duration-300 w-[92%] max-w-md"
+  >
+    <div class="bg-[#240615] text-white border border-pink-400/40 rounded-2xl px-4 py-3 shadow-float flex items-center justify-between gap-3">
+      <div class="flex items-center gap-2.5">
+        <span class="w-7 h-7 rounded-full bg-gradient-to-tr from-[#EC006E] to-[#FF66B2] flex items-center justify-center text-xs shrink-0">
+          <i class="fa-solid fa-check"></i>
+        </span>
+        <span id="toast-message" class="text-sm font-semibold">تم النسخ بنجاح</span>
+      </div>
+      <span class="text-[11px] text-pink-200 font-medium">Kayan</span>
+    </div>
+  </div>
+
+  <!-- Main Mobile-First Container -->
+  <main class="relative z-10 max-w-xl mx-auto px-4 pt-6 pb-16">
+
+    <!-- Top Language Toggle & Quick Tag -->
+    <div class="flex items-center justify-between gap-2 mb-5">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/95 border border-pink-200/80 text-xs font-bold text-[#880E4F] shadow-sm">
+        <i class="fa-solid fa-sparkles text-[#EC006E]"></i>
+        <span data-i18n="topBadge">أفضل جودة بأقل سعر</span>
+      </span>
+
+      <button
+        id="lang-toggle-btn"
+        type="button"
+        onclick="toggleLanguage()"
+        class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/95 hover:bg-pink-50 border border-pink-200 text-xs font-bold text-[#3B0822] shadow-sm transition cursor-pointer"
+        aria-label="Switch Language"
+      >
+        <i class="fa-solid fa-globe text-[#EC006E]"></i>
+        <span id="lang-label">English</span>
+      </button>
+    </div>
+
+    <!-- Hero Identity Card with Kayan Logo -->
+    <section class="relative overflow-hidden bg-white/92 backdrop-blur-md rounded-[30px] p-5 sm:p-7 border border-pink-200/80 shadow-card text-center mb-6">
+      <img
+        src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=80"
+        alt=""
+        aria-hidden="true"
+        class="absolute inset-0 w-full h-full object-cover opacity-[0.07] pointer-events-none"
+      />
+      <div class="relative z-10 inset-x-8 top-0 h-1 rounded-b-full bg-gradient-to-r from-transparent via-[#EC006E] to-transparent mb-3"></div>
+
+      <!-- Logo Row flanked by Mini Creams & Body Splash Portraits -->
+      <div class="relative z-10 flex items-center justify-center gap-2.5 sm:gap-4 mb-4">
+        <div class="w-16 h-24 sm:w-20 sm:h-28 rounded-2xl overflow-hidden border-2 border-pink-200/90 shadow-md -rotate-6 shrink-0 bg-pink-50">
+          <img
+            src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=400&q=80"
+            alt="بدي سبلاش"
+            class="w-full h-full object-cover"
+          />
+        </div>
+
+        <!-- Center Exact Kayan Logo Badge (معدّل حسب المطلوب) -->
+        <div class="w-44 h-44 sm:w-52 sm:h-52 rounded-full p-1.5 bg-gradient-to-tr from-[#880E4F] via-[#EC006E] to-[#FF85C2] shadow-gloss pulse-ring shrink-0">
+          <div id="hero-logo-mount" class="w-full h-full rounded-full bg-white flex items-center justify-center overflow-hidden border-2 border-white relative">
+            <img
+              src="https://i.ibb.co/gbDKp3LL/Whats-App-Image-2026-12-13-at-1-57-21-PM.jpg"
+              alt="كيان | Kayan Cosmetic Logo"
+              class="w-[92%] h-[92%] object-contain rounded-full"
+            />
+          </div>
+        </div>
+
+        <div class="w-16 h-24 sm:w-20 sm:h-28 rounded-2xl overflow-hidden border-2 border-pink-200/90 shadow-md rotate-6 shrink-0 bg-pink-50">
+          <img
+            src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=400&q=80"
+            alt="كريمات ترطيب"
+            class="w-full h-full object-cover"
+          />
+        </div>
+      </div>
+
+      <!-- Brand Title -->
+      <h1 class="relative z-10 text-2xl sm:text-3xl font-black text-[#240615] tracking-tight">
+        كيان <span class="text-[#EC006E]">|</span> <span class="font-latin font-extrabold">Kayan Cosmetic</span>
+      </h1>
+      <p class="relative z-10 text-xs sm:text-sm font-bold text-[#880E4F] mt-1 font-latin">
+        Skin Care • Body Splash • Accessories • Make Up • Creams
+      </p>
+
+      <!-- Brand Terms & Highlights Pills -->
+      <div class="relative z-10 mt-5 flex flex-wrap items-center justify-center gap-2">
+        <span class="px-3 py-1 rounded-full bg-gradient-to-r from-[#FFF0F6] to-[#FFE3F0] border border-pink-200 text-xs font-bold text-[#9D004C]">
+          ✨ <span data-i18n="pill1">أفضل جودة بأقل سعر</span>
+        </span>
+        <span class="px-3 py-1 rounded-full bg-gradient-to-r from-[#FFF0F6] to-[#FFE3F0] border border-pink-200 text-xs font-bold text-[#9D004C]">
+          🧴 <span data-i18n="pill5">كريمات وعناية بالبشرة</span>
+        </span>
+        <span class="px-3 py-1 rounded-full bg-gradient-to-r from-[#FFF0F6] to-[#FFE3F0] border border-pink-200 text-xs font-bold text-[#9D004C]">
+          🌸 <span data-i18n="pill3">بدي سبلاش بروائح ساحرة</span>
+        </span>
+        <span class="px-3 py-1 rounded-full bg-gradient-to-r from-[#FFF0F6] to-[#FFE3F0] border border-pink-200 text-xs font-bold text-[#9D004C]">
+          💄 <span data-i18n="pill4">ميكب ولمسة أنوثة</span>
+        </span>
+        <span class="px-3 py-1 rounded-full bg-gradient-to-r from-[#FFF0F6] to-[#FFE3F0] border border-pink-200 text-xs font-bold text-[#9D004C]">
+          💎 <span data-i18n="pill2">إكسسوارات ومنتجات أصلية</span>
+        </span>
+        <span class="px-3 py-1 rounded-full bg-gradient-to-r from-[#FFF0F6] to-[#FFE3F0] border border-pink-200 text-xs font-bold text-[#9D004C]">
+          🎁 <span data-i18n="pill6">عروض وخصومات مستمرة</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- Rich Feminine Beauty Showcase Grid -->
+    <section aria-label="معرض الجمال والعناية والكريمات والبدي سبلاش" class="mb-6">
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-3">
+        <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-gradient-to-br from-[#FF4DA6] via-[#EC006E] to-[#56072E] shadow-card border-2 border-white">
+          <img
+            src="https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=600&q=80"
+            alt="بدي سبلاش وعطور منعشة"
+            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#240615]/85 via-[#240615]/15 to-transparent flex flex-col justify-end p-3">
+            <span class="text-[10px] font-bold text-pink-200 font-latin">BODY SPLASH</span>
+            <span data-i18n="cardSplashTitle" class="text-xs sm:text-sm font-extrabold text-white leading-tight">بدي سبلاش وروائح ناعمة</span>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-gradient-to-br from-[#FF85C2] via-[#D81B60] to-[#4A0E2E] shadow-card border-2 border-white">
+          <img
+            src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=600&q=80"
+            alt="كريمات ترطيب وتفتيح"
+            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#240615]/85 via-[#240615]/15 to-transparent flex flex-col justify-end p-3">
+            <span class="text-[10px] font-bold text-pink-200 font-latin">SILKY CREAMS</span>
+            <span data-i18n="card2Title" class="text-xs sm:text-sm font-extrabold text-white leading-tight">كريمات ترطيب وعناية</span>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-gradient-to-br from-[#F472B6] via-[#EC006E] to-[#3B0722] shadow-card border-2 border-white">
+          <img
+            src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80"
+            alt="بنت تضع كريم للعناية بالبشرة"
+            class="w-full h-full object-cover object-top group-hover:scale-105 transition duration-500"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#240615]/85 via-[#240615]/15 to-transparent flex flex-col justify-end p-3">
+            <span class="text-[10px] font-bold text-pink-200 font-latin">SKIN GLOW</span>
+            <span data-i18n="card4Title" class="text-xs sm:text-sm font-extrabold text-white leading-tight">نضارة وإشراقة تدوم</span>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-gradient-to-br from-[#FF4DA6] via-[#EC006E] to-[#56072E] shadow-card border-2 border-white">
+          <img
+            src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=600&q=80"
+            alt="مستحضرات تجميل وميكب لامع"
+            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#240615]/85 via-[#240615]/15 to-transparent flex flex-col justify-end p-3">
+            <span class="text-[10px] font-bold text-pink-200 font-latin">GLOSS &amp; MAKEUP</span>
+            <span data-i18n="card1Title" class="text-xs sm:text-sm font-extrabold text-white leading-tight">ميكب ولمعة جذابة</span>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-gradient-to-br from-[#F472B6] via-[#BE185D] to-[#3B0722] shadow-card border-2 border-white">
+          <img
+            src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=600&q=80"
+            alt="لوشن وسيروم للبشرة"
+            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#240615]/85 via-[#240615]/15 to-transparent flex flex-col justify-end p-3">
+            <span class="text-[10px] font-bold text-pink-200 font-latin">BODY LOTION</span>
+            <span data-i18n="cardLotionTitle" class="text-xs sm:text-sm font-extrabold text-white leading-tight">لوشن وسيروم نعومة</span>
+          </div>
+        </div>
+
+        <div class="group relative rounded-2xl overflow-hidden aspect-[4/5] bg-gradient-to-br from-[#F472B6] via-[#BE185D] to-[#3B0722] shadow-card border-2 border-white">
+          <img
+            src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=600&q=80"
+            alt="إكسسوارات وجمال"
+            class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+            loading="lazy"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#240615]/85 via-[#240615]/15 to-transparent flex flex-col justify-end p-3">
+            <span class="text-[10px] font-bold text-pink-200 font-latin">ACCESSORIES</span>
+            <span data-i18n="card3Title" class="text-xs sm:text-sm font-extrabold text-white leading-tight">إكسسوارات ولمسة أنوثة</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social & Community Direct Links -->
+    <section aria-label="روابط التواصل والقنوات" class="mb-6">
+      <div class="space-y-3">
+        <a
+          href="https://wa.me/201159058710"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="gloss-btn flex items-center justify-between bg-gradient-to-r from-[#F0FDF4] to-white hover:to-[#DCFCE7]/70 border border-emerald-200 rounded-2xl p-3.5 sm:p-4 shadow-card group"
+        >
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#16A34A] to-[#25D366] text-white flex items-center justify-center text-2xl shadow-md shrink-0">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <span data-i18n="waDirectName" class="font-extrabold text-[#240615] text-sm sm:text-base">واتساب مباشر • WhatsApp</span>
+                <span class="px-2 py-0.5 text-[10px] font-extrabold rounded-full bg-emerald-600 text-white">DIRECT</span>
+              </div>
+              <div data-i18n="waDirectDesc" class="text-xs text-gray-600">تواصلي معنا مباشرة للطلب والاستفسار وإرسال إيصال الدفع</div>
+            </div>
+          </div>
+          <span class="w-9 h-9 rounded-xl bg-emerald-100 group-hover:bg-emerald-600 group-hover:text-white text-emerald-700 flex items-center justify-center transition">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+          </span>
+        </a>
+
+        <a
+          href="https://chat.whatsapp.com/HwgE9GIk83W3TFDoC1l8yw?s=cl&p=i&iam=2"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="gloss-btn flex items-center justify-between bg-gradient-to-r from-white/95 to-[#F0FDF4] hover:to-[#DCFCE7]/70 border border-emerald-200/80 rounded-2xl p-3.5 sm:p-4 shadow-card group"
+        >
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#15803D] to-[#25D366] text-white flex items-center justify-center text-2xl shadow-md shrink-0">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <span data-i18n="waGroupName" class="font-extrabold text-[#240615] text-sm sm:text-base">جروب الواتساب • WhatsApp Group</span>
+                <span class="px-2 py-0.5 text-[10px] font-extrabold rounded-full bg-emerald-600 text-white">GROUP</span>
+              </div>
+              <div data-i18n="waGroupDesc" class="text-xs text-gray-600">انضمي لجروب العروض والطلبات والاستفسار المباشر</div>
+            </div>
+          </div>
+          <span class="w-9 h-9 rounded-xl bg-pink-50 group-hover:bg-[#EC006E] group-hover:text-white text-[#EC006E] flex items-center justify-center transition">
+            <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+          </span>
+        </a>
+
+        <a
+          href="https://www.whatsapp.com/channel/0029Vb6jetRAYlUSzGJcBx2m"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="gloss-btn flex items-center justify-between bg-gradient-to-r from-white/95 to-[#FFF4F9] hover:to-[#FFE6F2] border border-pink-200 rounded-2xl p-3.5 sm:p-4 shadow-card group"
+        >
+          <div class="flex items-center gap-3.5">
+            <div class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-[#128C7E] to-[#25D366] text-white flex items-center justify-center text-2xl shadow-md shrink-0">
+              <i class="fa-brands fa-whatsapp"></i>
+            </div>
+            <div>
+              <div class="flex items-center gap-2">
+                <span data-i18n="waChannelName" class="font-extrabold text-[#240615] text-sm sm:text-base">قناة الواتساب • WhatsApp Channel</span>
+                <span class="px-2 py-0.5 text-[10px] font-extrabold rounded-full bg-[#EC006E] text-white">VIP</span>
+              </div>
+              <div data-i18n="waChannelDesc" class="text-xs text-gray-600">تابعي القناة لأحدث الخصومات والوصول الجديد</div>
+            </div>
+          </div>
+          <span class="w-9 h-9 rounded-xl bg-pink-100 group-hover:bg-[#EC006E] group-hover:text-white text-[#EC006E] flex items-center justify-center transition">
+            <i class="fa-solid fa-arrow
